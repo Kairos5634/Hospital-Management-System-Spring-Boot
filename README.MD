@@ -184,10 +184,11 @@ This project can be deployed on:
 
 ## Screenshots
 
-![Login page](docs/screenshots/Screenshot 2026-12-02 094451 )
-![Admin dashboard](docs/screenshots/Screenshot 2026-12-02 094434)
+![Login page](docs/screenshots/Screenshot 2026-12-02 094451.png)
+![Admin dashboard](docs/screenshots/Screenshot 2026-12-02 094434.png)
 
-<img src="docs/screenshots/Screenshot 2026-12-02 094434" alt="Admin dashboard" width="700">
+<img src="docs/screenshots/Screenshot 2026-12-02 094451.png" alt="Admin dashboard" width="700">
+<img src="docs/screenshots/Screenshot 2026-12-02 094434.png" alt="Admin dashboard" width="700">
 
 ---
 
