@@ -187,6 +187,8 @@ This project can be deployed on:
 ![Login page](docs/screenshots/Screenshot 2026-12-02 094451 )
 ![Admin dashboard](docs/screenshots/Screenshot 2026-12-02 094434)
 
+<img src="docs/screenshots/Screenshot 2026-12-02 094434" alt="Admin dashboard" width="700">
+
 ---
 
 ## Future Improvements
