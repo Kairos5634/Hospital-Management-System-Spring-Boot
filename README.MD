@@ -1,3 +1,5 @@
+![CI](https://github.com/Kairos5634/Hospital-Management-System-Spring-Boot/actions/workflows/ci.yml/badge.svg)
+
 # Hospital Management System
 
 A modern full-stack Hospital Management System built using Spring Boot, Java 21, PostgreSQL, Thymeleaf, and Tailwind CSS.
