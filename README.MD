@@ -182,7 +182,10 @@ This project can be deployed on:
 
 ## Screenshots
 
-Add screenshots here after deployment.
+## Screenshots
+
+![Login page](docs/screenshots/Screenshot 2026-12-02 094451 )
+![Admin dashboard](docs/screenshots/Screenshot 2026-12-02 094434)
 
 ---
 
